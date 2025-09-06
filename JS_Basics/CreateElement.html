@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #212121;color: white;">
+    <ul class="lang">
+        <li>JS</li>
+    </ul>
+    
+</body>
+<script>
+        function addlang(name){
+            const li=document.createElement('li');
+            li.innerHTML = `${name}`;
+            document.querySelector('.lang').appendChild(li);
+        }
+        addlang("Python")
+
+        function addOptiLang(name){
+            const li = document.createElement('li');
+            li.appendChild(document.createTextNode(name))
+            document.querySelector('.lang').appendChild(li);
+        }
+        addOptiLang("c")
+        //edit
+        const secLang = document.querySelector('li:nth-child(2)');
+        const newLang = document.createElement('li'); 
+        newLang.textContent = 'TypeScript'; 
+        secLang.replaceWith(newLang);
+
+
+        //remove
+        const ThirdLang= document.querySelector('li:nth-child(1)').remove()
+
+    </script>
+</html>

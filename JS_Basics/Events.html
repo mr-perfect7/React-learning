@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            height: 300px;
+            width: 200px;
+        }
+        ul{
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+    <h2>Images</h2>
+    <ul id="images">
+        <li><img src="https://i.pinimg.com/originals/34/a6/f4/34a6f4bb9f1099946b224e6fc62a8af7.jpg" alt = " "></li>
+        <li><img src="https://th.bing.com/th/id/R.5c949658f4dac72f8ff88f91d27f6201?rik=2fVi8UiS2aX13A&riu=http%3a%2f%2fsimplywallpaper.net%2fpictures%2f2010%2f10%2f27%2fsally-Pixar-Cars-Wallpaper.jpg&ehk=%2fwrkDXDBvWNI400mCBF36%2fpm8xcyDqEGNPt3LeaBKKg%3d&risl=&pid=ImgRaw&r=0" alt = " "></li>
+        <li><img src="https://i.pinimg.com/736x/d4/23/0b/d4230bb89b0763c36afff9a75bf2ca2b.jpg" alt = " "></li>
+        <li><img src="https://pm1.narvii.com/6468/714c7cd672cb819a8989cf2f932c2d1f481ee5b0_hq.jpg" alt = " "></li>
+        <li><img src="https://pm1.narvii.com/6468/714c7cd672cb819a8989cf2f932c2d1f481ee5b0_hq.jpg" alt = " "></li>
+        <li>Click me</li>
+    </ul>
+</body>
+<script>
+    const ul =  document.querySelector('#images');
+    ul.addEventListener('click',function(e){
+        console.log(e.target);
+        if(e.target.tagName === 'IMG'){
+            e.target.parentNode.remove();
+        }
+        
+    })
+</script>
+</html>
